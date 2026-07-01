@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="hr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kontakt | Coaching Studio</title>
+    <meta name="description" content="Kontakt stranica za individualni coaching, savjetovanje, radionice i suradnje.">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="announcement">Odgovor na upit salje se u roku od 2 radna dana</div>
+    <header class="site-header">
+      <a class="brand" href="index.html"><span>Coaching</span><strong>Studio</strong></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Glavna navigacija">
+        <a href="o-meni.html">O meni</a>
+        <a href="individualni-rad.html">Individualni rad</a>
+        <a href="radionice.html">Radionice</a>
+        <a href="blog.html">Blog</a>
+        <a href="podcast.html">Podcast</a>
+        <a href="kontakt.html" aria-current="page">Kontakt</a>
+      </nav>
+    </header>
+    <main>
+      <section class="contact-layout">
+        <div>
+          <p class="eyebrow">Kontakt</p>
+          <h1>Posaljite upit za individualni rad, radionice ili suradnju.</h1>
+          <p>U poruci ukratko opisite temu s kojom dolazite i koji oblik podrske vas zanima.</p>
+          <div class="contact-details">
+            <a href="mailto:kontakt@vasa-domena.hr">kontakt@vasa-domena.hr</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+          </div>
+        </div>
+        <form class="contact-form" data-form="contact">
+          <label for="name">Ime i prezime</label>
+          <input id="name" name="name" type="text" required>
+          <label for="email">Email adresa</label>
+          <input id="email" name="email" type="email" required>
+          <label for="topic">Tema</label>
+          <select id="topic" name="topic">
+            <option>Individualni rad</option>
+            <option>Radionice</option>
+            <option>Suradnja</option>
+            <option>Drugo</option>
+          </select>
+          <label for="message">Poruka</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+          <label class="check"><input type="checkbox" required><span>Pristajem da se moji podaci koriste iskljucivo za odgovor na ovaj upit.</span></label>
+          <button class="button primary" type="submit">Posalji upit</button>
+          <p class="form-message" role="status"></p>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer compact-footer"><small>© 2026 Coaching Studio</small><a href="index.html">Pocetna</a></footer>
+    <div class="cookie-banner" data-cookie-banner><div><strong>Privatnost i kolacici</strong><p>Koristimo osnovne kolacice za rad stranice.</p></div><div class="cookie-actions"><button class="button ghost" type="button" data-cookie-decline>Odbij</button><button class="button primary" type="button" data-cookie-accept>Prihvati</button></div></div>
+  </body>
+</html>
